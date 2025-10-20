@@ -18,13 +18,13 @@
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav">
           <li class="nav-item">
-            <a class="nav-link" aria-current="page" href="index.php?tela=livro">🕮 cadastrar livros</a>
+            <a class="nav-link" aria-current="page" href="index.php?tela=livro">🕮 Cadastrar livros</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="index.php?tela=aluno">👤 cadastrar aluno</a>
+            <a class="nav-link" href="index.php?tela=aluno">👤 Cadastrar aluno</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="index.php?tela=emprestimo">⇄ realizar empréstimo</a>
+            <a class="nav-link" href="index.php?tela=emprestimo">⇄ Realizar empréstimo</a>
           </li>
         </ul>
       </div>
